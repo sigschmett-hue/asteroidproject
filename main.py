@@ -1,7 +1,7 @@
 import pygame
 from logger import log_state
-from player import Player
-from constants import SCREEN_WIDTH, SCREEN_HEIGHT, PLAYER_RADIUS, LINE_WIDTH
+from player import *
+from constants import *
 def main():
     print("Starting Asteroids with pygame version: 2.6.1")
     print("Screen width: 1280 Screen height: 720")
